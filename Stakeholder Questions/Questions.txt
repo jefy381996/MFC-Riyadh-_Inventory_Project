@@ -1,0 +1,7 @@
+1. which items are being expired before 3/1/2026
+2. Which category has most items?
+3. Which category has most items to be expired in next 6 months. also list the items
+4. Which category is costing higher amount of purchase?
+5. top 5 costly items in each category
+6.List of items according to Months wise expiries
+7. How many items with more than 2 expiries in each category
